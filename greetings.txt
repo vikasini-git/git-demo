@@ -1,2 +1,2 @@
 Hello World!
-Welcome to branch-A
+This is from branch-B
